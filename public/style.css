@@ -1,0 +1,562 @@
+/* UNIVERSAL STYLE */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* NAVBAR */
+nav {
+  background-color: #0077b6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+nav .logo {
+  font-size: 1.5rem;
+  color: #fff;
+  font-weight: 700;
+}
+
+nav .links a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav .links a:hover {
+  color: #ffdd00;
+}
+
+nav button {
+  background-color: #ffdd00;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav button:hover {
+  background-color: #ffc300;
+}
+
+/* HERO */
+.hero {
+  background: url("hospital.jpg") center/cover no-repeat;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: white;
+  position: relative;
+  text-align: center;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+.hero h1, .hero p {
+  position: relative;
+  z-index: 1;
+}
+
+/* CONTENT BOXES */
+section {
+  padding: 50px 20px;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.feature {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.feature:hover {
+  transform: translateY(-5px);
+}
+
+.feature i {
+  font-size: 40px;
+  color: #0077b6;
+  margin-bottom: 10px;
+}
+
+/* FORMS */
+.form-container {
+  max-width: 500px;
+  margin: 50px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group input, .form-group select, .form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button.primary-btn {
+  width: 100%;
+  background-color: #0077b6;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button.primary-btn:hover {
+  background-color: #005f8a;
+}
+
+/* FOOTER */
+footer {
+  background-color: #0077b6;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+/* ======== Doctors Page ======== */
+
+.doctor-section {
+  text-align: center;
+  padding: 50px 20px;
+  background: #f8f9fa;
+}
+
+.doctor-section h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #0077b6;
+  font-weight: 600;
+}
+
+.doctor-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.doctor-card {
+  background: #fff;
+  border-radius: 15px;
+  width: 250px;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.doctor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.doctor-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #0077b6;
+  margin-bottom: 15px;
+}
+
+.doctor-card h3 {
+  font-size: 1.2rem;
+  color: #0077b6;
+  margin-bottom: 5px;
+}
+
+.doctor-card p {
+  font-size: 0.9rem;
+  margin: 5px 0;
+}
+
+.doctor-card .socials i {
+  color: #0077b6;
+  margin: 8px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.doctor-card .socials i:hover {
+  color: #005f8a;
+}
+
+/* Active nav link */
+nav .links a.active {
+  color: #0077b6;
+  font-weight: bold;
+  border-bottom: 2px solid #0077b6;
+}
+/* ======== Register Page with Image Background ======== */
+
+.register-section {
+  min-height: 100vh;
+  min-width: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* 🌆 Hospital background image */
+  background: url("doctor.jpg")
+              no-repeat center center/cover;
+
+  /* optional dark overlay for readability */
+  position: relative;
+}
+
+.register-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 40, 80, 0.45); /* subtle dark blue overlay */
+  z-index: 0;
+}
+
+.register-container {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  width: 100%;
+  max-width: 420px;
+  padding: 35px 40px;
+  text-align: center;
+}
+
+.register-container h2 {
+  color: #0077b6;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.register-container input,
+.register-container select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.register-container input:focus,
+.register-container select:focus {
+  border-color: #0077b6;
+}
+
+.register-container button {
+  width: 100%;
+  background-color: #0077b6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 10px;
+}
+
+.register-container button:hover {
+  background-color: #005f8a;
+}
+
+.register-container a {
+  color: #0077b6;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.register-container a:hover {
+  text-decoration: underline;
+}
+/* ======== Appointment Page ======== */
+
+.appointment-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content:center ;
+
+  /* 🏥 Background image */
+  background: url("appointment.jpg")
+              no-repeat center center/cover;
+  
+  position: relative;
+}
+
+.appointment-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 60, 100, 0.4); /* subtle overlay */
+  z-index: 0;
+}
+
+.appointment-container {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  width: 100%;
+  max-width: 450px;
+  padding: 35px 40px;
+  text-align: center;
+}
+
+.appointment-container h2 {
+  color: #0077b6;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.appointment-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.appointment-container input,
+.appointment-container select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.appointment-container input:focus,
+.appointment-container select:focus {
+  border-color: #0077b6;
+}
+
+.appointment-container button {
+  background-color: #0077b6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.appointment-container button:hover {
+  background-color: #005f8a;
+}
+/* ======== Contact Page ======== */
+.contact-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url("contact.jpg")
+              no-repeat center center/cover;
+  position: relative;
+}
+
+.contact-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 50, 90, 0.5);
+  z-index: 0;
+}
+
+.contact-container {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  max-width: 550px;
+  width: 90%;
+  padding: 35px 40px;
+  text-align: center;
+}
+
+.contact-container h2 {
+  color: #0077b6;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.contact-container p {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.contact-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-container input,
+.contact-container textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+  resize: none;
+}
+
+.contact-container input:focus,
+.contact-container textarea:focus {
+  border-color: #0077b6;
+}
+
+.contact-container button {
+  background-color: #0077b6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.contact-container button:hover {
+  background-color: #005f8a;
+}
+
+.contact-info {
+  margin-top: 25px;
+  font-size: 0.95rem;
+  color: #333;
+  text-align: left;
+  line-height: 1.6;
+}
+/* LOGIN MODAL STYLING */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #ffffff;
+  padding: 30px 40px;
+  border-radius: 15px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+  position: relative;
+}
+
+.modal-content h2 {
+  margin-bottom: 20px;
+  color: #0078aa;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px 35px 10px 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.input-group i {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+}
+
+.modal-content button {
+  background: #0078aa;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.modal-content button:hover {
+  background: #005f82;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 22px;
+  cursor: pointer;
+  color: #333;
+}
